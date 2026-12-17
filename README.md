@@ -11,5 +11,3 @@ Prints totals per category.
 python sales_summary.py
 ```
 
-## Author
-Your Name - Business Information Systems, Helwan University

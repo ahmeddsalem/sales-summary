@@ -1,4 +1,4 @@
-"""Small data-analysis script used for the GitHub assignment."""
+
 import csv
 from collections import defaultdict
 

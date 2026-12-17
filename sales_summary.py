@@ -15,6 +15,10 @@ def total_by_category(rows):
     return dict(totals)
 
 
+def grand_total(rows):
+    return sum(float(r["amount"]) for r in rows)
+
+
 if __name__ == "__main__":
     rows = load_sales("sales.csv")
     for category, total in sorted(total_by_category(rows).items()):

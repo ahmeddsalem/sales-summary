@@ -4,6 +4,7 @@ A small Python project I used to practice Git and GitHub.
 
 ## What it does
 Reads `sales.csv` and prints the total sales amount per category.
+Prints totals per category.
 
 ## How to run
 ```
